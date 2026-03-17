@@ -1,8 +1,9 @@
 <template>
-  <div class="syrup"></div>
+  <div class="syrup" :style="{ backgroundColor: color }"></div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">defineProps<{ color: string }>();</script>
+
 <style lang="scss" scoped>
 .syrup {
   transform: translateY(400%);
